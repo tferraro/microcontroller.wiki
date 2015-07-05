@@ -2,8 +2,8 @@
 
 ### [Introduction](https://github.com/tferraro/microcontroller/wiki/Introduction)
 
-### Microcontroller Simulator Settings
+### [Microcontroller Simulator Settings](https://github.com/tferraro/microcontroller/wiki/Microcontroller-Simulator-Settings)
 
-### Instruction Set
+### [Instruction Set](https://github.com/tferraro/microcontroller/wiki/Instruction-Set)
 
-### Operation Set
+### [Operation Set](https://github.com/tferraro/microcontroller/wiki/Operation-Set)
