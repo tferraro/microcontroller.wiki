@@ -1,6 +1,6 @@
 # Welcome to the microcontroller wiki!
 
-### Introduction
+### [Introduction](https://github.com/tferraro/microcontroller/wiki/Introduction)
 
 ### Microcontroller Simulator Settings
 
